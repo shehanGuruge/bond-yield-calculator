@@ -1,21 +1,9 @@
 import { useState } from 'react';
-import { ZodError } from 'zod';
-
 import { BondCalculationResult, BondCashFlowRow } from '../interfaces';
 import { BondFormErrors, BondFormField, BondFormValues, bondFormSchema, bondInputSchema, defaultBondFormValues } from '../schemas';
 import { calculateBondResults, generateBondCashFlowSchedule } from '../utils';
+import { mapZodErrors } from '../utils/mapZodErrors';
 
-const mapZodErrors = (error: ZodError<BondFormValues>): BondFormErrors => {
-    return error.issues.reduce<BondFormErrors>((accumulator, issue) => {
-        const field = issue.path[0];
-
-        if (typeof field === 'string' && !(field in accumulator)) {
-            accumulator[field as BondFormField] = issue.message;
-        }
-
-        return accumulator;
-    }, {});
-};
 
 export const useBondCalculatorForm = () => {
     const [values, setValues] = useState<BondFormValues>(defaultBondFormValues);
