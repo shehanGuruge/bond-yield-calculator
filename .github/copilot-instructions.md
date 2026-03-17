@@ -20,7 +20,9 @@ React Native + Expo + TypeScript **Bond Yield Calculator** app.
 
 ## Structure & File Conventions
 - **Business logic:** `src/utils/` — never inside components  
-  - File names: lowercase, hyphen-separated, e.g., `bond-calculations.ts`  
+  - Each file should export a single function
+  - Reusable utility functions should be in separate files and should be used by other utility functions or components.
+  - File names: **camelCase**  e.g., `bondCalculations.ts`  
 - **TypeScript interfaces:** `types/bond.ts`  
 - **Screens:** `src/screens/`  
   - File names: PascalCase matching component name, e.g., `CalculatorScreen.tsx`  
