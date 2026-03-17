@@ -7,10 +7,12 @@ interface InputFieldProps {
     onChangeText: (text: string) => void;
     keyboardType?: 'numeric' | 'default';
     error?: string;
+    title: string;
 }
 
-const InputField = ({ placeholder, value, onChangeText, keyboardType = 'default', error }: InputFieldProps) => (
+const InputField = ({ placeholder, value, onChangeText, keyboardType = 'default', error, title }: InputFieldProps) => (
     <>
+    <Text className='text-gray-800 mb-[2px]'>{title}</Text>
         <TextInput
             className="border border-gray-300 rounded-lg p-3 mb-2"
             placeholder={placeholder}

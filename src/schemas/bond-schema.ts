@@ -20,7 +20,7 @@ export const bondFormSchema = z.object({
     couponFrequency: z.enum(['annual', 'semi-annual'], {
         error: 'Coupon frequency must be annual or semi-annual',
     }),
-    maturityYears: positiveNumberString('Maturity years'),
+    maturityYears: positiveNumberString('Maturity years').refine((value) => Number.isInteger(Number(value)), 'Decimal places are not allowed'),
     currentPrice: positiveNumberString('Current price'),
 });
 
