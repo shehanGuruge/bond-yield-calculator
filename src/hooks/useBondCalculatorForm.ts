@@ -1,8 +1,8 @@
 import { useState } from 'react';
 import { ZodError } from 'zod';
 
+import { BondCalculationResult, BondCashFlowRow } from '../interfaces';
 import { BondFormErrors, BondFormField, BondFormValues, bondFormSchema, bondInputSchema, defaultBondFormValues } from '../schemas';
-import { BondCalculationResult, BondCashFlowRow } from '../types';
 import { calculateBondResults, generateBondCashFlowSchedule } from '../utils';
 
 const mapZodErrors = (error: ZodError<BondFormValues>): BondFormErrors => {

@@ -1,6 +1,6 @@
 import { z } from 'zod';
 
-import { Bond } from '../types';
+import { Bond } from '../interfaces';
 
 const positiveNumberString = (fieldName: string) => z.string()
     .trim()

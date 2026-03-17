@@ -1,7 +1,7 @@
 import React from 'react';
 import { ScrollView, Text, View } from 'react-native';
 
-import { BondCashFlowRow } from '../types';
+import { BondCashFlowRow } from '../../interfaces';
 
 interface CashFlowTableProps {
     rows: BondCashFlowRow[];

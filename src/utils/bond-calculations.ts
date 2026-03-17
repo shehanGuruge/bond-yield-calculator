@@ -1,4 +1,4 @@
-import { Bond, BondCalculationResult, BondCashFlowRow } from '../types';
+import { Bond, BondCalculationResult, BondCashFlowRow } from '../interfaces';
 
 const formatDate = (date: Date): string => {
     return date.toISOString().split('T')[0];

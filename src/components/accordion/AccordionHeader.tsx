@@ -1,6 +1,6 @@
 import React from 'react';
 import { Text, TouchableOpacity, View } from 'react-native';
-import { useAccordion } from './Accordion';
+import { useAccordion } from './AccordionContext';
 
 interface AccordionHeaderProps {
     id: string;

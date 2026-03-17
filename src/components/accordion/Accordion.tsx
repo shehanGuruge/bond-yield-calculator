@@ -1,19 +1,6 @@
-import React, { createContext, useContext, useState } from 'react';
+import React, { useState } from 'react';
 import { View } from 'react-native';
-
-interface AccordionContextType {
-    openItems: string[];
-    toggle: (id: string) => void;
-    isOpen: (id: string) => boolean;
-}
-
-const AccordionContext = createContext<AccordionContextType | null>(null);
-
-export const useAccordion = () => {
-    const context = useContext(AccordionContext);
-    if (!context) throw new Error('useAccordion must be used within Accordion');
-    return context;
-};
+import { AccordionContext } from './AccordionContext';
 
 interface AccordionProps {
     children: React.ReactNode;

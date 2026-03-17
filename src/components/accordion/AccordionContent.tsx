@@ -1,7 +1,7 @@
 import React, { useEffect } from 'react';
 import { LayoutChangeEvent, View } from 'react-native';
 import Animated, { useAnimatedStyle, useSharedValue, withTiming } from 'react-native-reanimated';
-import { useAccordion } from './Accordion';
+import { useAccordion } from './AccordionContext';
 
 interface AccordionContentProps {
     id: string;

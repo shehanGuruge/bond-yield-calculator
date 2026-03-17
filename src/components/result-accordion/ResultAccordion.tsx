@@ -1,11 +1,11 @@
 import React from 'react';
 import { Text, View } from 'react-native';
 
-import { BondCalculationResult } from '../../types';
-import Accordion from './Accordion';
-import AccordionContent from './AccordionContent';
-import AccordionHeader from './AccordionHeader';
-import AccordionItem from './AccordionItem';
+import { BondCalculationResult } from '../../interfaces';
+import Accordion from '../accordion/Accordion';
+import AccordionContent from '../accordion/AccordionContent';
+import AccordionHeader from '../accordion/AccordionHeader';
+import AccordionItem from '../accordion/AccordionItem';
 
 interface ResultAccordionProps {
     results: BondCalculationResult;
